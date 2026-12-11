@@ -1,0 +1,3 @@
+# Logistic Regression Work
+
+This repository contains a Jupyter notebook, `lab_jupyter_logistic_regression.ipynb`, that walks through building a multinomial logistic regression classifier with scikit-learn. The model uses a food nutrition dataset for people with diabetes, loaded from a public URL, to classify each food item as "More Often", "Less Often" or "In Moderation". The notebook covers exploratory data analysis, feature scaling with `MinMaxScaler`, a stratified train/test split, and training, tuning and interpreting the model. It then evaluates the results with metrics such as accuracy, a classification report and a confusion matrix.
